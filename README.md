@@ -7,6 +7,7 @@ version longue et à des shorts, en gardant tout l'échange et en ne coupant que
   son agent (Claude Code ou autre) : il suffit pour refaire un montage de bout en bout.
 - **`scripts/`** — le moteur.
 - **`examples/`** — les specs réelles des épisodes #1 et #2.
+- **`motion/`** — composants Remotion (habillage motion des shorts, thèmes undust et Tartiflette) : un short = un JSON. Voir `motion/README.md`.
 
 Le code vit ici ; les rushes, les rendus et les docs d'épisode restent dans le dossier
 partagé `Cafe-IA/` (Nextcloud). Rien de volumineux dans git.
